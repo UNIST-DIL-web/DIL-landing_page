@@ -112,3 +112,16 @@ img{display:block;width:100%;height:auto}
  .people h3{font-size:19px}
  .people p{font-size:14px}
 }
+
+/* Members navigation */
+.members-menu{position:relative}
+.members-menu summary{cursor:pointer;list-style:none;padding:7px 0;border-bottom:2px solid transparent}
+.members-menu summary::-webkit-details-marker{display:none}
+.members-menu summary::after{content:"";display:inline-block;width:.4em;height:.4em;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:0 .2em .2em .6em}
+.members-menu[open] summary::after{transform:rotate(225deg);margin-bottom:0}
+.members-menu.selected summary,.members-menu[open] summary,.members-menu summary:hover{border-color:currentColor}
+.members-menu.selected summary{font-weight:700}
+.members-links{position:absolute;top:calc(100% + 5px);left:-14px;z-index:10;min-width:184px;background:white;border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px #0a22421a;padding:5px}
+.site-nav .members-links a{display:block;padding:11px 10px;border:0;border-radius:3px}
+.members-links a:hover,.members-links a:focus-visible,.members-links a[aria-current]{background:#eef2f7}
+.members-menu summary:focus-visible{outline:3px solid #b5894b;outline-offset:3px}

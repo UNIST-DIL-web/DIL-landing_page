@@ -6,8 +6,36 @@
     <nav class="site-nav" aria-label="Main">
       {% for path in site.header_pages %}
         {% assign item = site.pages | where: "path", path | first %}
-        <a class="page-link" href="{{ item.url | relative_url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% if path == 'members.md' %}
+          <details class="members-menu{% if page.url == item.url or page.url == '/alumni/' %} selected{% endif %}">
+            <summary>Members</summary>
+            <div class="members-links">
+              <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>Current Members</a>
+              <a href="{{ '/alumni/' | relative_url }}"{% if page.url == '/alumni/' %} aria-current="page"{% endif %}>Alumni</a>
+            </div>
+          </details>
+        {% else %}
+          <a class="page-link" href="{{ item.url | relative_url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endif %}
       {% endfor %}
     </nav>
   </div>
 </header>
+
+<script>
+(() => {
+  const menu = document.querySelector('.members-menu');
+  if (!menu) return;
+  function closeOutside(event) {
+    if (menu.open && !menu.contains(event.target)) menu.open = false;
+  }
+  document.addEventListener('click', closeOutside);
+  document.addEventListener('focusin', closeOutside);
+  menu.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.open) {
+      menu.open = false;
+      menu.querySelector('summary').focus();
+    }
+  });
+})();
+</script>
