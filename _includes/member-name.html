@@ -1,8 +1,19 @@
-{%- assign homepage = site.data.homepages[include.name] | default: '' | strip -%}
-{%- assign https_prefix = homepage | slice: 0, 8 -%}
-{%- assign http_prefix = homepage | slice: 0, 7 -%}
-{%- if https_prefix == 'https://' or http_prefix == 'http://' -%}
-<a href="{{ homepage | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{{ include.name | escape }} homepage (opens in a new tab)">{{ include.label | default: include.name | escape }}&nbsp;<span aria-hidden="true">↗</span></a>
-{%- elsif include.label == nil -%}
-{{ include.name | escape }}
-{%- endif -%}
+{% assign contact = site.data.homepages[include.name] %}
+{% assign address = contact.email | default: "" | strip %}
+{% if address != "" %}
+  <a class="member-email" href="mailto:{{ address | escape }}">{{ address | escape }}</a>
+{% endif %}
+{% assign labels = "Homepage,CV,GitHub" | split: "," %}
+{% capture links %}
+  {% for label in labels %}
+    {% assign key = label | downcase %}
+    {% assign url = contact[key] | default: "" | strip %}
+    {% assign https = url | slice: 0, 8 %}
+    {% assign http = url | slice: 0, 7 %}
+    {% if https == "https://" or http == "http://" %}
+      <a href="{{ url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{{ include.name | escape }} {{ label }}">{{ label }}</a>
+    {% endif %}
+  {% endfor %}
+{% endcapture %}
+{% assign links = links | strip %}
+{% if links != "" %}<div class="member-links">{{ links }}</div>{% endif %}

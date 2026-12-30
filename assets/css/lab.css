@@ -95,7 +95,7 @@ img{display:block;width:100%;height:auto}
  .venue small{display:inline;margin-left:10px}
  .site-nav{flex-wrap:wrap;font-size:14px;gap:0 16px}
  .interns li{grid-template-columns:1fr 1fr}
- .interns span:last-child{grid-column:1/-1}
+ .interns span:last-of-type{grid-column:1/-1}
 }
 @media(max-width:540px){
  .areas,.albums{grid-template-columns:1fr}
@@ -125,3 +125,12 @@ img{display:block;width:100%;height:auto}
 .site-nav .members-links a{display:block;padding:11px 10px;border:0;border-radius:3px}
 .members-links a:hover,.members-links a:focus-visible,.members-links a[aria-current]{background:#eef2f7}
 .members-menu summary:focus-visible{outline:3px solid #b5894b;outline-offset:3px}
+
+.people article > div,.profile article{min-width:0}
+.member-email{display:block;width:fit-content;margin-top:6px;color:#36516c;font-size:14px;overflow-wrap:anywhere;text-decoration:none}
+.member-email:hover{text-decoration:underline}
+.member-links{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:9px}
+.member-links a{font-size:13px;font-weight:650;color:var(--ink);background:#ecf1f6;padding:4px 10px;border-radius:3px;text-decoration:none}
+.member-links a:hover,.member-links a:focus-visible{background:var(--ink);color:white;text-decoration:none}
+.interns .member-email,.interns .member-links{grid-column:1/-1;margin-top:0}
+.profile .profile-links{margin-top:9px}

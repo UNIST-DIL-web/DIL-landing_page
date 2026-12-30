@@ -1,29 +1,164 @@
-# Edit only the URL inside the second pair of quotes. Leave "" to hide the link.
-# Shared by Current Members and Alumni.
-"Yeon-Chang Lee": "https://sites.google.com/view/yclee/"
-"Soyoung Park": "https://sybeam27.github.io/index.html"
-"Jeonghan Son": ""
-"Minseong Seo": ""
-"SangHui Kwon": ""
-"Daehee Kang": "https://archivehee.github.io/"
-"JeongHo Kim": ""
-"Sumin Park": ""
-"Yonghun Jeong": ""
-"Hyungjun Lee": ""
-"Hyeonju Shin": ""
-"Hongjae Kim": ""
-"Hyunjeong Noh": ""
-"Bohyun Hwang": ""
-"Yejin Jo": ""
-"Seo-eun Cha": ""
-"Minsung Park": ""
-"Kuyng Own Hong": ""
-"Daehee Jang": ""
-"Jiwoo Kang": ""
-"Donguk Park": ""
-"ChanWoo Park": ""
-"Kwanyun Lee": ""
-"Mino Kim": ""
-"Hyunju Kim": ""
-"Heebeom Park": ""
-"Wonjune Lee": ""
+# Current Members and Alumni share this file. Keep the names unchanged.
+# Leave unavailable fields empty. Use full https:// URLs for links.
+
+"Yeon-Chang Lee":
+  email: "yeonchang@unist.ac.kr"
+  homepage: "https://sites.google.com/view/yclee/"
+  cv: ""
+  github: ""
+
+"Soyoung Park":
+  email: ""
+  homepage: "https://sybeam27.github.io/index.html"
+  cv: ""
+  github: ""
+
+"Jeonghan Son":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Minseong Seo":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"SangHui Kwon":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Daehee Kang":
+  email: ""
+  homepage: "https://archivehee.github.io/"
+  cv: ""
+  github: ""
+
+"JeongHo Kim":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Sumin Park":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Yonghun Jeong":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: "https://github.com/hun9008"
+
+"Hyungjun Lee":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Hyeonju Shin":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Hongjae Kim":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Hyunjeong Noh":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Bohyun Hwang":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Yejin Jo":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Seo-eun Cha":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Minsung Park":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Kuyng Own Hong":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Daehee Jang":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Jiwoo Kang":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Donguk Park":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"ChanWoo Park":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Kwanyun Lee":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Mino Kim":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Hyunju Kim":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Heebeom Park":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""
+
+"Wonjune Lee":
+  email: ""
+  homepage: ""
+  cv: ""
+  github: ""

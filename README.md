@@ -2,9 +2,9 @@
 
 https://unist-dil-web.github.io/DIL-landing_page/
 
-## Member homepages
+## Member contact details
 
-Edit [_data/homepages.yml](_data/homepages.yml). Keep the names unchanged. Enter a full URL in the quotes after a name, or leave `""` to display the name without a link. Both Members and Alumni use this file.
+Edit [_data/homepages.yml](_data/homepages.yml) for both Current Members and Alumni. Keep names unchanged. Use a plain email address for `email` and full URLs for `homepage`, `cv` and `github`. Empty values (`""`) stay hidden. Only enter details intended for public display.
 
 ## Editing
 
