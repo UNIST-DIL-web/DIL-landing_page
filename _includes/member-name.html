@@ -1,0 +1,8 @@
+{%- assign homepage = site.data.homepages[include.name] | default: '' | strip -%}
+{%- assign https_prefix = homepage | slice: 0, 8 -%}
+{%- assign http_prefix = homepage | slice: 0, 7 -%}
+{%- if https_prefix == 'https://' or http_prefix == 'http://' -%}
+<a href="{{ homepage | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{{ include.name | escape }} homepage (opens in a new tab)">{{ include.label | default: include.name | escape }}&nbsp;<span aria-hidden="true">↗</span></a>
+{%- elsif include.label == nil -%}
+{{ include.name | escape }}
+{%- endif -%}

@@ -2,6 +2,10 @@
 
 https://unist-dil-web.github.io/DIL-landing_page/
 
+## Member homepages
+
+Edit [_data/homepages.yml](_data/homepages.yml). Keep the names unchanged. Enter a full URL in the quotes after a name, or leave `""` to display the name without a link. Both Members and Alumni use this file.
+
 ## Editing
 
 - Home and recruitment — index.html and contact.md
