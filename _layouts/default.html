@@ -3,8 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title | escape }} · {{ site.title }}</title>
+
+  <!-- SEO Title -->
+  {% if page.url == "/" %}
+  <title>UNIST DI Lab | Data Intelligence Lab | Prof. Yeon-Chang Lee</title>
+  {% else %}
+  <title>{{ page.title | escape }} | UNIST DI Lab</title>
+  {% endif %}
+
+  <!-- SEO Description -->
+  <meta name="description" content="UNIST Data Intelligence Lab (DI Lab), led by Prof. Yeon-Chang Lee at UNIST Graduate School of AI. Our research focuses on Graph Machine Learning, Knowledge Graphs, Recommender Systems, and Trustworthy AI.">
+
+  <!-- Search Engine -->
+  <meta name="robots" content="index, follow">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="UNIST DI Lab">
+  <meta property="og:title" content="UNIST Data Intelligence Lab">
+  <meta property="og:description" content="Data Intelligence Lab at UNIST Graduate School of AI, led by Prof. Yeon-Chang Lee.">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/images/logo_dil.png' | absolute_url }}">
+
+  <!-- Favicon & CSS -->
   <link rel="icon" href="{{ '/assets/images/logo_dil.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/lab.css' | relative_url }}">
 </head>
