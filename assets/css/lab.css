@@ -136,3 +136,28 @@ img{display:block;width:100%;height:auto}
 .member-links a:hover,.member-links a:focus-visible{background:var(--ink);color:white;text-decoration:none}
 .interns .member-email,.interns .member-links{grid-column:1/-1;margin-top:0}
 .profile .profile-links{margin-top:9px}
+
+/* Member and alumni section dividers */
+.people-heading{
+  display:flex;
+  align-items:center;
+  gap:clamp(10px,1.6vw,20px);
+  margin:44px 0 22px;
+}
+.people-heading span{order:-1;text-wrap:balance}
+.people-heading::before{
+  content:"";
+  flex:1 0 24px;
+  height:1px;
+  background:#93a6ba;
+}
+.people-heading::after{
+  content:"";
+  flex:0 0 62px;
+  height:30px;
+  background:url("../images/lab/home0.png") center / contain no-repeat;
+}
+@media(max-width:540px){
+  .people-heading{font-size:21px;margin:34px 0 18px}
+  .people-heading::after{flex-basis:48px;height:24px}
+}

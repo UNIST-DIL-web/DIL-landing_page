@@ -4,7 +4,7 @@ title: Alumni
 permalink: /alumni/
 ---
 
-<h2>Graduate Alumni</h2>
+<h2 class="people-heading"><span>Graduate Alumni</span></h2>
 <div class="people">
   <article>
     <img src="{{ site.baseurl }}/assets/images/lab/jiwoo.jpeg" alt="Jiwoo Kang" loading="lazy">
@@ -32,7 +32,7 @@ permalink: /alumni/
   </article>
 </div>
 
-<h2>Former Undergraduate Interns</h2>
+<h2 class="people-heading"><span>Former Undergraduate Interns</span></h2>
 <ul class="interns">
   <li><b>ChanWoo Park</b><span>CSE, UNIST</span><span>24.05–25.02</span>{% include member-name.html name="ChanWoo Park" %}</li>
   <li><b>Kwanyun Lee</b><span>IE, UNIST</span><span>25.01–25.03</span>{% include member-name.html name="Kwanyun Lee" %}</li>
