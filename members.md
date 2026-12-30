@@ -35,6 +35,6 @@ permalink: /members/
 <li><b>Yejin Jo</b><span>UNIST</span><span>From 2026.04</span>{% include member-name.html name="Yejin Jo" %}</li>
 <li><b>Seo-eun Cha</b><span>Dongduk Women's University</span><span>From 2026.07</span>{% include member-name.html name="Seo-eun Cha" %}</li>
 <li><b>Minsung Park</b><span>UNIST</span><span>From 2026.09</span>{% include member-name.html name="Minsung Park" %}</li>
-<li><b>Kuyng Own Hong</b><span>UNIST</span><span>From 2026.09</span>{% include member-name.html name="Kuyng Own Hong" %}</li>
+<li><b>Kyoung Won Hong</b><span>UNIST</span><span>From 2026.09</span>{% include member-name.html name="Kuyng Own Hong" %}</li>
 <li><b>Daehee Jang</b><span>Kookmin University</span><span>From 2026.09</span>{% include member-name.html name="Daehee Jang" %}</li>
 </ul>
