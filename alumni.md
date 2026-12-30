@@ -26,7 +26,7 @@ permalink: /alumni/
     <img src="{{ site.baseurl }}/assets/images/lab/members9.png" alt="Donguk Park" loading="lazy">
     <div>
       <h3>Donguk Park</h3>
-      <p>M.S. Student (Spring 2025)</p>
+      <p>M.S. (25.03–26.02)</p>
       <p>Intern (24.06–25.02)</p>
     {% include member-name.html name="Donguk Park" %}</div>
   </article>
