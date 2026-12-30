@@ -1,6 +1,6 @@
 # UNIST Data Intelligence Lab
 
-Jekyll project site for [UNIST-DIL-web/DIL-landing_page](https://github.com/UNIST-DIL-web/DIL-landing_page). Content migrated from [Google Sites](https://sites.google.com/view/unist-dilab/home). The shared layout is adapted from the lab's Jekyll YAT template. See LICENSE.txt for theme attribution and NOTICE-MIT.txt for the original site license.
+https://unist-dil-web.github.io/DIL-landing_page/
 
 ## Editing
 
