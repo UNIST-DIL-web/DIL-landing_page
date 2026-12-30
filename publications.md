@@ -4,7 +4,7 @@ title: "Publications"
 permalink: /publications/
 ---
 
-<div class="lab">
+<div class="lab publications">
 <h1>Publications</h1>
 <p>Our primary goal is to publish the papers in top-tier conferences related to <strong>the Web, information retrieval, and data mining</strong>. These conferences include WWW, ACM KDD, ACM SIGIR, ACM CIKM, IEEE ICDM, and ACM WSDM.</p>
 <h2><strong>Preprints</strong></h2>

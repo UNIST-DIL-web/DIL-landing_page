@@ -1,0 +1,9 @@
+<div class="grid albums">
+  {% for album in site.data.albums %}
+    <a href="{{ site.baseurl }}/gallery/{{ album.id }}/">
+      <img loading="lazy" src="{{ site.baseurl }}/assets/images/lab/{{ album.cover }}" alt="">
+      <strong>{{ album.title | default: 'Lab Event' | escape }}</strong>
+      <span>{{ album.dates | escape }}</span>
+    </a>
+  {% endfor %}
+</div>
