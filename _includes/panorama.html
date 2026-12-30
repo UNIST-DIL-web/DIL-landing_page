@@ -1,0 +1,22 @@
+{% if page.url == '/' %}
+<section class="panorama home">
+  <div class="wrapper">
+    <div class="eyebrow">UNIST &nbsp; / &nbsp; Graduate School of AI</div>
+    <h1>Data Intelligence Lab</h1>
+    <p>We study how graphs and recommender systems shape the information people see.</p>
+    <div class="actions">
+      <a href="#research">Explore research &nbsp; ↗</a>
+      <a href="{{ '/contact/' | relative_url }}">Join the lab &nbsp; →</a>
+    </div>
+  </div>
+</section>
+{% else %}
+<section class="panorama">
+  <div class="wrapper">
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.title == 'Members' %}<span>19 members</span>{% endif %}
+    {% if page.title == 'Publications' %}<span>51 entries</span>{% endif %}
+    {% if page.title == 'Gallery' %}<span>{{ site.data.albums | size }} albums</span>{% endif %}
+  </div>
+</section>
+{% endif %}

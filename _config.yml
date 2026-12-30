@@ -4,10 +4,9 @@ baseurl: /DIL-landing_page
 lang: en
 header_pages:
   - index.html
-  - research.md
   - members.md
   - publications.md
   - projects.html
   - gallery.html
   - contact.md
-exclude: [README.md, LICENSE, LICENSE.txt, NOTICE-MIT.txt, Gemfile, Gemfile.lock]
+exclude: [README.md, LICENSE, LICENSE.txt, Gemfile, Gemfile.lock]

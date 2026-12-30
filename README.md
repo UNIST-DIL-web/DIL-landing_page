@@ -5,9 +5,9 @@ Jekyll project site for [UNIST-DIL-web/DIL-landing_page](https://github.com/UNIS
 ## Editing
 
 - Home and recruitment — index.html and contact.md
-- Research areas — research.md and index.html
+- Research areas — index.html (research.md redirects old bookmarks)
 - People and papers — members.md and publications.md
-- Projects and events — projects.html, gallery.html and gallery/
+- Projects and events — projects.html, _data/albums.yml, gallery.html and gallery/
 - Local media — assets/images/lab/
 - Shared styles and navigation — assets/css/lab.css, _includes/ and _config.yml
 

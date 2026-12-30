@@ -10,7 +10,10 @@
 </head>
 <body>
   {% include header.html %}
-  <main class="page-content"><div class="wrapper">{{ content }}</div></main>
+  <main>
+    {% include panorama.html %}
+    <div class="wrapper page-content">{{ content }}</div>
+  </main>
   {% include footer.html %}
 </body>
 </html>
