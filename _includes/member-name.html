@@ -1,7 +1,7 @@
 {% assign contact = site.data.homepages[include.name] %}
 {% assign address = contact.email | default: "" | strip %}
 {% if address != "" %}
-  <a class="member-email" href="mailto:{{ address | escape }}">{{ address | escape }}</a>
+  <span class="member-email">{{ address | replace: '@', ' [at] ' | replace: '.', ' [dot] ' | escape }}</span>
 {% endif %}
 {% assign labels = "Homepage,CV,GitHub" | split: "," %}
 {% capture links %}

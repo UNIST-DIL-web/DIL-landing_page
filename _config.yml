@@ -8,5 +8,4 @@ header_pages:
   - publications.md
   - projects.html
   - gallery.html
-  - contact.md
 exclude: [README.md, LICENSE, LICENSE.txt, Gemfile, Gemfile.lock]

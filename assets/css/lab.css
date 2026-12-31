@@ -40,8 +40,18 @@ img{display:block;width:100%;height:auto}
 .areas h3{margin:14px 0 10px;font-size:22px;min-height:2.28em}
 .research{scroll-margin-top:28px}
 .research img{margin-top:38px}
-.recruit{margin-top:42px;border-top:1px solid var(--line);padding-top:32px}
-.recruit h3,.lab h3{margin-top:22px}
+.publication-intro{max-width:90ch;color:var(--ink);line-height:1.65;margin:0 0 20px}
+.publication-intro u{text-underline-offset:3px}
+.recent-news{margin-top:42px}
+.recent-news ul{margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.recent-news li{display:grid;grid-template-columns:205px 1fr;align-items:baseline;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.recent-news li span{font-size:14px;font-weight:650;color:var(--gold)}
+.recent-news li a{font-weight:650;text-decoration:none}
+.recent-news li a:hover{text-decoration:underline}
+.recent-news li a::after{content:" ↗";font-size:.85em;color:var(--gold)}
+.paper:target{scroll-margin-top:18px;background:#f2f5fa}
+@media(max-width:680px){.recent-news li{grid-template-columns:1fr;gap:5px}}
+.lab h3{margin-top:22px}
 .profile{gap:36px}
 .profile img{width:clamp(200px,23vw,248px);flex:none}
 .profile h3,.lab .profile h3{font-size:36px;margin:7px 0}
@@ -130,7 +140,6 @@ img{display:block;width:100%;height:auto}
 
 .people article > div,.profile article{min-width:0}
 .member-email{display:block;width:fit-content;margin-top:6px;color:#36516c;font-size:14px;overflow-wrap:anywhere;text-decoration:none}
-.member-email:hover{text-decoration:underline}
 .member-links{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:9px}
 .member-links a{font-size:13px;font-weight:650;color:var(--ink);background:#ecf1f6;padding:4px 10px;border-radius:3px;text-decoration:none}
 .member-links a:hover,.member-links a:focus-visible{background:var(--ink);color:white;text-decoration:none}

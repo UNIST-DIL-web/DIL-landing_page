@@ -1,0 +1,30 @@
+<section class="recent-news" id="news" aria-labelledby="recent-heading">
+  <h2 id="recent-heading">Recent News</h2>
+  <ul>
+    {% assign remaining = 10 %}
+    {% for item in site.data.news.announcements limit:10 %}
+      <li>
+        <span>{{ item.label | escape }}</span>
+        {% if item.url and item.url != "" %}
+          <a href="{{ item.url | relative_url | escape }}">{{ item.title | escape }}</a>
+        {% else %}
+          <strong>{{ item.title | escape }}</strong>
+        {% endif %}
+      </li>
+      {% assign remaining = remaining | minus: 1 %}
+    {% endfor %}
+    {% if remaining > 0 %}
+      {% assign publications = site.pages | where: "path", "publications.md" | first %}
+      {% assign entries = publications.content | split: '<section id="papers">' | last | split: '</section>' | first | split: '<article class="paper" id="' %}
+      {% for entry in entries offset:1 limit:remaining %}
+        {% assign paper_id = entry | split: '"' | first %}
+        {% assign venue = entry | split: '<div class="venue">' | last | split: '<small>' | first | strip_html %}
+        {% assign title = entry | split: '<h3>' | last | split: '</h3>' | first | strip_html %}
+        <li>
+          <span>{{ venue | escape_once }}</span>
+          <a href="{{ '/publications/' | relative_url }}#{{ paper_id | escape }}">{{ title | escape_once }}</a>
+        </li>
+      {% endfor %}
+    {% endif %}
+  </ul>
+</section>

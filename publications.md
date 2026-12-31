@@ -5,6 +5,7 @@ permalink: /publications/
 ---
 
 <div class="publications">
+<p class="publication-intro">Our primary goal is to publish the papers in top-tier conferences related to <strong>the Web, information retrieval, and data mining</strong>. These conferences include <u>WWW, ACM KDD, ACM SIGIR, ACM CIKM, IEEE ICDM, and ACM WSDM</u>.</p>
 <nav class="tabs" aria-label="Publication categories">
 <a href="#papers">Conference &amp; Journal Papers &nbsp;43</a>
 <a href="#preprints">Preprints &nbsp;4</a>

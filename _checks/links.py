@@ -39,3 +39,8 @@ for page in pages:
 if failures:
     raise SystemExit(f"Broken links: {failures}")
 print(f"Checked {len(pages)} pages.")
+
+home = (root / "index.html").read_text(encoding="utf-8")
+news = home.split('id="news"', 1)[-1].split('</section>', 1)[0]
+if news.count('<li>') != 10:
+    raise SystemExit('Recent News must contain ten entries. Check the publication markup.')

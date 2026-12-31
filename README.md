@@ -8,7 +8,8 @@ Edit [_data/homepages.yml](_data/homepages.yml) for both Current Members and Alu
 
 ## Editing
 
-- Home and recruitment — index.html and contact.md
+- Home — index.html
+- Recent News — add awards and announcements at the top of [_data/news.yml](_data/news.yml). The first 10 items are shown, with remaining slots filled from Conference & Journal Papers in publications.md. Keep the newest papers first and preserve their article IDs, venue and title markup.
 - Research areas — index.html (research.md redirects old bookmarks)
 - People and papers — members.md and publications.md
 - Projects and events — projects.html, _data/albums.yml, gallery.html and gallery/
