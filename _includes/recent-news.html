@@ -21,7 +21,7 @@
         {% assign venue = entry | split: '<div class="venue">' | last | split: '<small>' | first | strip_html %}
         {% assign title = entry | split: '<h3>' | last | split: '</h3>' | first | strip_html %}
         <li>
-          <span>{{ venue | escape_once }}</span>
+          <span>{% if site.data.news.accepted_papers contains paper_id %}<small>Paper accepted</small>{% endif %}{{ venue | escape_once }}</span>
           <a href="{{ '/publications/' | relative_url }}#{{ paper_id | escape }}">{{ title | escape_once }}</a>
         </li>
       {% endfor %}

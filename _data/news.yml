@@ -5,3 +5,17 @@ announcements:
 #  - label: "Award · YYYY.MM"
 #    title: "수상 소식 제목"
 #    url: ""
+
+# Publications의 논문 ID를 등록하면 해당 소식에 Paper accepted가 표시됩니다.
+# 노출 순서는 Publications와 동일하며 새 논문이 등록되면 오래된 소식은 자동으로 밀려납니다.
+accepted_papers:
+  - "C32"
+  - "C31"
+  - "C30"
+  - "C29"
+  - "C28"
+  - "J11"
+  - "C27"
+  - "C26"
+  - "C25"
+  - "J10"

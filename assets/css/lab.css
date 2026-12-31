@@ -46,6 +46,7 @@ img{display:block;width:100%;height:auto}
 .recent-news ul{margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
 .recent-news li{display:grid;grid-template-columns:205px 1fr;align-items:baseline;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
 .recent-news li span{font-size:14px;font-weight:650;color:var(--gold)}
+.recent-news li small{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 .recent-news li a{font-weight:650;text-decoration:none}
 .recent-news li a:hover{text-decoration:underline}
 .recent-news li a::after{content:" ↗";font-size:.85em;color:var(--gold)}
